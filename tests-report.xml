@@ -1,42 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites>
-  <testsuite name="" tests="26" assertions="62" errors="0" warnings="0" failures="0" skipped="0" time="1.132849">
-    <testsuite name="Unit" tests="20" assertions="53" errors="0" warnings="0" failures="0" skipped="0" time="0.777579">
-      <testsuite name="Tests\Unit\ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" tests="20" assertions="53" errors="0" warnings="0" failures="0" skipped="0" time="0.777579">
-        <testcase name="testBasicTest" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="24" assertions="1" time="0.067604"/>
-        <testcase name="test_user_can_view_a_login_form" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="28" assertions="2" time="0.035968"/>
-        <testcase name="test_user_cannot_view_a_login_form_when_authenticated" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="35" assertions="2" time="0.032116"/>
-        <testcase name="test_HomeView" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="44" assertions="2" time="0.016636"/>
-        <testcase name="testuser" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="54" assertions="1" time="0.021572"/>
-        <testcase name="test_UserReceivesAnEmailWithAPasswordResetLink" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="72" assertions="1" time="0.054810"/>
-        <testcase name="testEmailIsRequired" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="89" assertions="4" time="0.022972"/>
-        <testcase name="testEmailIsAValidEmail" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="97" assertions="4" time="0.025267"/>
-        <testcase name="test_DoesNotSendPasswordResetEmail" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="108" assertions="3" time="0.026768"/>
-        <testcase name="test_ChangesAUsersPassword" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="115" assertions="1" time="0.070273"/>
-        <testcase name="test_NewPassword" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="122" assertions="2" time="0.029575"/>
-        <testcase name="testgoogleredirect" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="141" assertions="1" time="0.017757"/>
-        <testcase name="testfacebookredirect" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="146" assertions="1" time="0.023776"/>
-        <testcase name="testgithubredirect" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="151" assertions="1" time="0.020805"/>
-        <testcase name="testItCallsTheGoogleCallbackWithoutLoginOrRegister" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="168" assertions="4" time="0.099888"/>
-        <testcase name="testItCallsTheFacebookCallbackWithoutLoginOrRegister" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="180" assertions="4" time="0.054786"/>
-        <testcase name="testItCallsTheGithubCallbackWithoutLoginOrRegister" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="190" assertions="4" time="0.059390"/>
-        <testcase name="testItCallsTheGoogleCallbackWithoutLogin" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="199" assertions="5" time="0.031261"/>
-        <testcase name="testItCallsTheFacebookCallbackWithoutLogin" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="205" assertions="5" time="0.034784"/>
-        <testcase name="testItCallsTheGithubCallbackWithoutLogin" class="Tests\Unit\ExampleTest" classname="Tests.Unit.ExampleTest" file="/var/www/html/laravel-socialite/tests/Unit/ExampleTest.php" line="213" assertions="5" time="0.031570"/>
-      </testsuite>
-    </testsuite>
-    <testsuite name="Feature" tests="6" assertions="9" errors="0" warnings="0" failures="0" skipped="0" time="0.355270">
-      <testsuite name="Tests\Feature\ExampleTest" file="/var/www/html/laravel-socialite/tests/Feature/ExampleTest.php" tests="1" assertions="1" errors="0" warnings="0" failures="0" skipped="0" time="0.022829">
-        <testcase name="testBasicTest" class="Tests\Feature\ExampleTest" classname="Tests.Feature.ExampleTest" file="/var/www/html/laravel-socialite/tests/Feature/ExampleTest.php" line="15" assertions="1" time="0.022829"/>
-      </testsuite>
-      <testsuite name="Tests\Feature\PasswordConfirmationTest" file="/var/www/html/laravel-socialite/tests/Feature/PasswordConfirmationTest.php" tests="3" assertions="4" errors="0" warnings="0" failures="0" skipped="0" time="0.272833">
-        <testcase name="test_confirm_password_screen_can_be_rendered" class="Tests\Feature\PasswordConfirmationTest" classname="Tests.Feature.PasswordConfirmationTest" file="/var/www/html/laravel-socialite/tests/Feature/PasswordConfirmationTest.php" line="13" assertions="1" time="0.114978"/>
-        <testcase name="test_password_can_be_confirmed" class="Tests\Feature\PasswordConfirmationTest" classname="Tests.Feature.PasswordConfirmationTest" file="/var/www/html/laravel-socialite/tests/Feature/PasswordConfirmationTest.php" line="22" assertions="2" time="0.077712"/>
-        <testcase name="test_password_is_not_confirmed_with_invalid_password" class="Tests\Feature\PasswordConfirmationTest" classname="Tests.Feature.PasswordConfirmationTest" file="/var/www/html/laravel-socialite/tests/Feature/PasswordConfirmationTest.php" line="34" assertions="1" time="0.080143"/>
-      </testsuite>
-      <testsuite name="Tests\Feature\RegistrationTest" file="/var/www/html/laravel-socialite/tests/Feature/RegistrationTest.php" tests="2" assertions="4" errors="0" warnings="0" failures="0" skipped="0" time="0.059608">
-        <testcase name="test_registration_screen_can_be_rendered" class="Tests\Feature\RegistrationTest" classname="Tests.Feature.RegistrationTest" file="/var/www/html/laravel-socialite/tests/Feature/RegistrationTest.php" line="13" assertions="1" time="0.026934"/>
-        <testcase name="test_new_users_can_register" class="Tests\Feature\RegistrationTest" classname="Tests.Feature.RegistrationTest" file="/var/www/html/laravel-socialite/tests/Feature/RegistrationTest.php" line="20" assertions="3" time="0.032674"/>
+  <testsuite name="" tests="1" assertions="1" errors="0" warnings="0" failures="0" skipped="0" time="0.102692">
+    <testsuite name="Feature" tests="1" assertions="1" errors="0" warnings="0" failures="0" skipped="0" time="0.102692">
+      <testsuite name="Tests\Feature\ExampleTest" file="/var/www/html/laravel-socialite/tests/Feature/ExampleTest.php" tests="1" assertions="1" errors="0" warnings="0" failures="0" skipped="0" time="0.102692">
+        <testcase name="testBasicTest" class="Tests\Feature\ExampleTest" classname="Tests.Feature.ExampleTest" file="/var/www/html/laravel-socialite/tests/Feature/ExampleTest.php" line="15" assertions="1" time="0.102692"/>
       </testsuite>
     </testsuite>
   </testsuite>
