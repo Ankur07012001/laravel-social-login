@@ -92,7 +92,7 @@ class LoginController extends Controller
         return redirect()->route('home');
     }
 
-    protected function _registerOrLoginUser($data)
+    public function _registerOrLoginUser($data)
     {
 
         $user = User::where('email', '=', $data->email)->first();
