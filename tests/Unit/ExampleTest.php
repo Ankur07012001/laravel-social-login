@@ -50,47 +50,4 @@ class ExampleTest extends TestCase
 
         $response->assertStatus(302);
     }
-
-    protected function passwordEmailPostRoute()
-    {
-        return route('password.email');
-    }
-
-    protected function passwordEmailGetRoute()
-    {
-        return route('password.email');
-    }
-
-    public function test_DoesNotSendPasswordResetEmail()
-    {
-        $this->doesntExpectJobs(ResetPassword::class);
-
-        $this->post('password/email', ['email' => 'invalid@email.com']);
-    }
-
-    public function test_ChangesAUsersPassword()
-    {
-        $user = User::factory()->create();
-
-        $this->assertTrue(Hash::check('password', $user->fresh()->password));
-    }
-
-    public function test_NewPassword()
-    {
-        $oldPassword = 'passwordd';
-        $newPassword = 'newoneooo';
-
-        $user = User::factory()->create(['password' => Hash::make($oldPassword)]);
-
-        $this->actingAs($user);
-
-        $response = $this->call('Post', 'password/reset', array(
-            '_token' => csrf_token(),
-            'current_password' => $oldPassword,
-            'new_password' => $newPassword,
-            'repeat_new_password' => $newPassword,
-        ));
-        $response->assertStatus(302);
-        $this->assertFalse(Hash::check($newPassword, $user->password));
-    }
 }

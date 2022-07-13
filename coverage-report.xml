@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1657618247">
-  <project timestamp="1657618247">
+<coverage generated="1657702636">
+  <project timestamp="1657702636">
     <file name="/var/www/html/laravel-socialite/app/Console/Kernel.php">
       <class name="App\Console\Kernel" namespace="global">
         <metrics complexity="2" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="2" coveredstatements="2" elements="3" coveredelements="3"/>
       </class>
-      <line num="34" type="method" name="commands" visibility="protected" complexity="1" crap="1" count="20"/>
-      <line num="36" type="stmt" count="20"/>
-      <line num="38" type="stmt" count="20"/>
+      <line num="34" type="method" name="commands" visibility="protected" complexity="1" crap="1" count="17"/>
+      <line num="36" type="stmt" count="17"/>
+      <line num="38" type="stmt" count="17"/>
       <metrics loc="41" ncloc="25" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="2" coveredstatements="2" elements="3" coveredelements="3"/>
     </file>
     <file name="/var/www/html/laravel-socialite/app/Exceptions/Handler.php">
@@ -177,8 +177,8 @@
       <class name="App\Providers\AuthServiceProvider" namespace="global">
         <metrics complexity="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
       </class>
-      <line num="24" type="method" name="boot" visibility="public" complexity="1" crap="1" count="20"/>
-      <line num="26" type="stmt" count="20"/>
+      <line num="24" type="method" name="boot" visibility="public" complexity="1" crap="1" count="17"/>
+      <line num="26" type="stmt" count="17"/>
       <metrics loc="31" ncloc="20" classes="1" methods="1" coveredmethods="1" conditionals="0" coveredconditionals="0" statements="1" coveredstatements="1" elements="2" coveredelements="2"/>
     </file>
     <file name="/var/www/html/laravel-socialite/app/Providers/EventServiceProvider.php">
@@ -191,18 +191,18 @@
       <class name="App\Providers\RouteServiceProvider" namespace="global">
         <metrics complexity="2" methods="2" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="10" coveredstatements="10" elements="12" coveredelements="12"/>
       </class>
-      <line num="36" type="method" name="boot" visibility="public" complexity="1" crap="1" count="20"/>
-      <line num="38" type="stmt" count="20"/>
-      <line num="40" type="stmt" count="20"/>
-      <line num="41" type="stmt" count="20"/>
-      <line num="42" type="stmt" count="20"/>
-      <line num="43" type="stmt" count="20"/>
-      <line num="44" type="stmt" count="20"/>
-      <line num="46" type="stmt" count="20"/>
-      <line num="47" type="stmt" count="20"/>
-      <line num="48" type="stmt" count="20"/>
-      <line num="57" type="method" name="configureRateLimiting" visibility="protected" complexity="1" crap="1" count="20"/>
-      <line num="59" type="stmt" count="20"/>
+      <line num="36" type="method" name="boot" visibility="public" complexity="1" crap="1" count="17"/>
+      <line num="38" type="stmt" count="17"/>
+      <line num="40" type="stmt" count="17"/>
+      <line num="41" type="stmt" count="17"/>
+      <line num="42" type="stmt" count="17"/>
+      <line num="43" type="stmt" count="17"/>
+      <line num="44" type="stmt" count="17"/>
+      <line num="46" type="stmt" count="17"/>
+      <line num="47" type="stmt" count="17"/>
+      <line num="48" type="stmt" count="17"/>
+      <line num="57" type="method" name="configureRateLimiting" visibility="protected" complexity="1" crap="1" count="17"/>
+      <line num="59" type="stmt" count="17"/>
       <metrics loc="64" ncloc="39" classes="1" methods="2" coveredmethods="2" conditionals="0" coveredconditionals="0" statements="10" coveredstatements="10" elements="12" coveredelements="12"/>
     </file>
     <metrics files="22" loc="826" ncloc="539" classes="9" methods="20" coveredmethods="20" conditionals="0" coveredconditionals="0" statements="52" coveredstatements="52" elements="72" coveredelements="72"/>
